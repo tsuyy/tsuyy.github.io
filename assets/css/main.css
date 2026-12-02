@@ -716,3 +716,8 @@ and (min-width : 1824px) {
 #projects .sublinks a { color: #000; opacity: .6; }
 #projects .sublinks a:hover { opacity: 1; color: var(--primary-purple); }
 .sublinks span { margin: 0 .4rem; opacity: .4; }
+
+/* Equal-height cards (M500 key design decisions) */
+.equal-cards > [class*="col"] { display: flex; }
+.equal-cards .card { width: 100%; }
+.equal-cards .card-img-top { height: 320px; object-fit: contain; padding: .5rem 1rem 0; }
