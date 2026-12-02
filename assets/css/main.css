@@ -704,7 +704,7 @@ and (min-width : 1824px) {
 .donut .d-lab { font-size: 6.5px; fill: #555; }
 .donut .seg { cursor: pointer; outline: none; transition: opacity .2s ease, stroke-width .2s ease; }
 .donut .d-default { pointer-events: none; }
-.donut svg:hover .seg:not(:hover), .donut svg:focus-within .seg:not(:focus) { opacity: .35; }
+.donut svg:hover .seg:not(:hover), .donut svg:focus-within .seg:not(:focus) { opacity: .5; }
 .donut .seg:hover, .donut .seg:focus { stroke-width: 16; }
 .donut-tip { position: fixed; z-index: 1000; pointer-events: none; padding: .35rem .6rem; border-radius: 6px; background: #111; color: #fff; font-size: .8rem; line-height: 1.2; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
 .donut-tip[hidden] { display: none; }
