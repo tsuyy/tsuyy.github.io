@@ -701,18 +701,13 @@ and (min-width : 1824px) {
 .donut svg { width: 100%; height: auto; overflow: visible; }
 .donut .d-big { font-size: 17px; font-weight: 600; fill: #111; }
 .donut .d-mid { font-size: 8.5px; font-weight: 600; fill: #111; }
-.donut .d-num { font-size: 14px; font-weight: 600; fill: #111; }
 .donut .d-lab { font-size: 6.5px; fill: #555; }
-.donut .d-sub { font-size: 5.5px; fill: #888; }
 .donut .seg { cursor: pointer; outline: none; transition: opacity .2s ease, stroke-width .2s ease; }
-.donut .d-default, .donut .d-info { pointer-events: none; transition: opacity .2s ease; }
-.donut .d-info { opacity: 0; }
+.donut .d-default { pointer-events: none; }
 .donut svg:hover .seg:not(:hover), .donut svg:focus-within .seg:not(:focus) { opacity: .35; }
-.donut .seg:hover, .donut .seg:focus { stroke-width: 17; }
-.donut .seg:hover ~ .d-default, .donut .seg:focus ~ .d-default { opacity: 0; }
-.donut .seg:nth-of-type(1):hover ~ g:nth-of-type(2), .donut .seg:nth-of-type(1):focus ~ g:nth-of-type(2),
-.donut .seg:nth-of-type(2):hover ~ g:nth-of-type(3), .donut .seg:nth-of-type(2):focus ~ g:nth-of-type(3),
-.donut .seg:nth-of-type(3):hover ~ g:nth-of-type(4), .donut .seg:nth-of-type(3):focus ~ g:nth-of-type(4) { opacity: 1; }
+.donut .seg:hover, .donut .seg:focus { stroke-width: 16; }
+.donut-tip { position: fixed; z-index: 1000; pointer-events: none; padding: .35rem .6rem; border-radius: 6px; background: #111; color: #fff; font-size: .8rem; line-height: 1.2; white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.donut-tip[hidden] { display: none; }
 .donut-hint { margin: 0 0 2.5em; font-size: .8rem; color: #888; text-align: center; letter-spacing: .02em; }
 
 .rounded-img { border-radius: 12px; }
