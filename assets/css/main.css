@@ -696,15 +696,24 @@ and (min-width : 1824px) {
 
 }
 /* Donut stats (Echo research) */
-.donuts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; margin: 2.5em 0; }
+.donuts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; margin: 2.5em 0 .6em; }
 .donut { flex: 1 1 180px; max-width: 240px; margin: 0; text-align: center; }
-.donut svg { width: 100%; height: auto; }
-.donut .d-num { font-size: 15px; font-weight: 600; fill: #111; }
+.donut svg { width: 100%; height: auto; overflow: visible; }
+.donut .d-big { font-size: 17px; font-weight: 600; fill: #111; }
+.donut .d-mid { font-size: 8.5px; font-weight: 600; fill: #111; }
+.donut .d-num { font-size: 14px; font-weight: 600; fill: #111; }
 .donut .d-lab { font-size: 6.5px; fill: #555; }
-.donut figcaption { margin-top: .6rem; font-size: .95rem; font-weight: 600; }
-.donut ul { list-style: none; margin: .4rem 0 0; padding: 0; font-size: .85rem; color: #444; }
-.donut li { display: flex; align-items: center; justify-content: center; gap: .4rem; }
-.donut .sw { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }
+.donut .d-sub { font-size: 5.5px; fill: #888; }
+.donut .seg { cursor: pointer; outline: none; transition: opacity .2s ease, stroke-width .2s ease; }
+.donut .d-default, .donut .d-info { pointer-events: none; transition: opacity .2s ease; }
+.donut .d-info { opacity: 0; }
+.donut svg:hover .seg:not(:hover), .donut svg:focus-within .seg:not(:focus) { opacity: .35; }
+.donut .seg:hover, .donut .seg:focus { stroke-width: 17; }
+.donut .seg:hover ~ .d-default, .donut .seg:focus ~ .d-default { opacity: 0; }
+.donut .seg:nth-of-type(1):hover ~ g:nth-of-type(2), .donut .seg:nth-of-type(1):focus ~ g:nth-of-type(2),
+.donut .seg:nth-of-type(2):hover ~ g:nth-of-type(3), .donut .seg:nth-of-type(2):focus ~ g:nth-of-type(3),
+.donut .seg:nth-of-type(3):hover ~ g:nth-of-type(4), .donut .seg:nth-of-type(3):focus ~ g:nth-of-type(4) { opacity: 1; }
+.donut-hint { margin: 0 0 2.5em; font-size: .8rem; color: #888; text-align: center; letter-spacing: .02em; }
 
 .rounded-img { border-radius: 12px; }
 
