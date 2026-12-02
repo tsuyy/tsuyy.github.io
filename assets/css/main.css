@@ -405,6 +405,7 @@ h6 {
 
 #projects ul {
     list-style: none;
+    padding-left: 0;
 }
 
 #projects ul li a {
@@ -694,3 +695,20 @@ and (min-width : 1224px) {
 and (min-width : 1824px) {
 
 }
+/* Donut stats (Echo research) */
+.donuts { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; margin: 2.5em 0; }
+.donut { flex: 1 1 180px; max-width: 240px; margin: 0; text-align: center; }
+.donut svg { width: 100%; height: auto; }
+.donut .d-num { font-size: 15px; font-weight: 600; fill: #111; }
+.donut .d-lab { font-size: 6.5px; fill: #555; }
+.donut figcaption { margin-top: .6rem; font-size: .95rem; font-weight: 600; }
+.donut ul { list-style: none; margin: .4rem 0 0; padding: 0; font-size: .85rem; color: #444; }
+.donut li { display: flex; align-items: center; justify-content: center; gap: .4rem; }
+.donut .sw { display: inline-block; width: .7rem; height: .7rem; border-radius: 50%; }
+
+.rounded-img { border-radius: 12px; }
+
+.sublinks { margin: -.4rem 0 1rem; font-size: .85rem; letter-spacing: .04em; }
+#projects .sublinks a { color: #000; opacity: .6; }
+#projects .sublinks a:hover { opacity: 1; color: var(--primary-purple); }
+.sublinks span { margin: 0 .4rem; opacity: .4; }
